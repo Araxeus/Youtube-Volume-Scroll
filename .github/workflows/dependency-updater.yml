@@ -15,11 +15,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
-      - run: bun ci
 
       - name: Run vendor update
-        uses: Araxeus/vendorfiles-action@368ef8c7570ae04717451914216e9cb270291ac0 # v1
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          package-manager: bun
+        uses: Araxeus/vendorfiles-action@cd3e98d54d70d4f0b19ffa944f0011f18ba85926 # v2.0.0
