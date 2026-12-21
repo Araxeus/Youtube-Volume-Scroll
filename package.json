@@ -24,15 +24,15 @@
   },
   "homepage": "https://github.com/Araxeus/Youtube-Volume-Scroll#readme",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@inquirer/prompts": "^8.7.5",
+    "@biomejs/biome": "^2.6.11",
+    "@inquirer/prompts": "^10.0.1",
     "@types/semver": "^7.8.0",
-    "detect-indent": "^7.0.2",
-    "globals": "^17.13.0",
-    "sass": "^1.107.1",
-    "semver": "^7.8.5",
+    "detect-indent": "^8.0.0",
+    "globals": "^17.15.0",
+    "sass": "^2.1.0",
+    "semver": "^7.8.6",
     "vendorfiles": "^1.4.4",
-    "web-ext": "^10.8.0"
+    "web-ext": "^10.10.0"
   },
   "vendorConfig": {
     "vendorFolder": "./unpacked/popup/vendors"
