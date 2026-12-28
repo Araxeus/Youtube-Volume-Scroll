@@ -19,7 +19,7 @@ jobs:
       - run: bun b
 
       - name: Publish to Chrome/Edge/Firefox stores
-        uses: creeperkatze/extension-publish@797030bc8a9f26541989b92ee174151f36e12975 # v1.1.1
+        uses: creeperkatze/extension-publish@43ff39e816aa8c99d79ecabb570f8c292d2103cc # v1.2.0
         with:
           # Chrome Web Store
           chrome-client-id: ${{ secrets.CHROME_CLIENT_ID }}
